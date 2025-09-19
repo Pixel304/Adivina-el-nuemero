@@ -1,0 +1,17 @@
+Adivina el numero
+Este es un programa el cual te pedira que adivines un numero entre el 1 y el 100, calcula el tiempo y el numero de intentos para adividar el numero
+En este programa puedes:
+-Adivinar el numero
+-Distraerte un rato
+-Ponerte a prueba
+ Es un programa el cual puedes utilizar para adivinar el numero.
+para hacerlo debes tener estos modulos:
+import sys
+import random
+import time
+from PyQt5.QtWidgets import*
+from PyQt5.QtCore import*
+from PyQt5.QtGui import*
+
+Autor: Paolo Palacios Rodriguez
+
